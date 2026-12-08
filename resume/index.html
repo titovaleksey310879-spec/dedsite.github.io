@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="ru" data-type="service">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="page-type" content="service" />
+  <meta name="site-kind" content="software" />
+  <title>Дмитрий Титов — AI Integration &amp; Product Lead</title>
+  <meta name="description" content="Дмитрий Титов: внедрение ИИ в коммерческие продукты и Bitrix24, технический Product Lead, Full-Cycle разработка, Reverse Engineering и видеопродакшн." />
+  <meta property="og:title" content="Дмитрий Титов — AI Integration &amp; Product Lead" />
+  <meta property="og:description" content="Bitrix24 + Telegram AI-бот (NDA) · 60 000+ строк кода · Reverse Engineering · Мультиагентные системы." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://titovaleksey310879-spec.github.io/dedsite.github.io/" />
+  <meta property="og:image" content="https://titovaleksey310879-spec.github.io/dedsite.github.io/assets/showcase_bitrix.jpg" />
+  <meta property="og:image:width" content="1152" />
+  <meta property="og:image:height" content="864" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://titovaleksey310879-spec.github.io/dedsite.github.io/" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D1D1F'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='26' fill='%23FFFFFF'%3E%D0%94%D0%A2%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Calibrated Apple/Airbnb-grade light surfaces & inks */
+      --bg: #FFFFFF;
+      --bg-soft: #F5F5F7;
+      --bg-lilac: #F6F6FC;
+      --ink: #1D1D1F;
+      --ink-sec: #515154;
+      --ink-muted: #7B7B85;
+      --line: #E8E8ED;
+      --line-soft: #F1F1F5;
+
+      /* Contextual accents (Sai Tharun harmony) */
+      --coral: #F26440;
+      --blue: #2563EB;
+      --emerald: #0F9D6E;
+      --violet: #6C5CE7;
+
+      /* Shadows (ambient + contact, never muddy) */
+      --shadow-float: 0 2px 6px rgba(29, 29, 31, 0.04), 0 18px 40px rgba(29, 29, 31, 0.08);
+      --shadow-photo: 0 4px 12px rgba(29, 29, 31, 0.05), 0 28px 64px rgba(29, 29, 31, 0.11);
+      --shadow-btn: 0 2px 6px rgba(29, 29, 31, 0.1), 0 12px 26px rgba(29, 29, 31, 0.14);
+
+      /* Motion tokens (Taste Skill) */
+      --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+      --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+      --t-in: 150ms;
+      --t-out: 120ms;
+      --t-press: 90ms;
+
+      --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      --font-hand: "Caveat", cursive;
+      --container: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    @media (pointer: fine) {
+      html { overscroll-behavior: none; }
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    ::selection {
+      background: rgba(108, 92, 231, 0.16);
+      color: var(--ink);
+    }
+
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(108, 92, 231, 0.12);
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: rgba(108, 92, 231, 0.12);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--violet);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -64px;
+      z-index: 200;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: top var(--t-in) var(--ease-ui);
+    }
+
+    .skip-link:focus { top: 16px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 max(32px, env(safe-area-inset-left));
+    }
+
+    /* ================= NAVBAR ================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(29, 29, 31, 0.05);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 20px;
+    }
+
+    .wordmark {
+      font-weight: 800;
+      font-size: 16.5px;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .topnav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-sec);
+    }
+
+    .topnav a {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 0;
+      transition: color var(--t-in) var(--ease-ui);
+    }
+
+    .topnav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--coral);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform var(--t-in) var(--ease-ui);
+    }
+
+    .topnav a:hover,
+    .topnav a[aria-current="page"] {
+      color: var(--ink);
+    }
+
+    .topnav a:hover::after,
+    .topnav a[aria-current="page"]::after {
+      transform: scaleX(1);
+    }
+
+    .menu-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      padding: 8px 24px 20px;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      padding: 13px 0;
+      font-size: 15px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .mobile-menu a:last-child { border-bottom: none; color: var(--violet); }
+
+    /* ================= HERO WITH RADAR & ENTRANCE ================= */
+    .hero {
+      position: relative;
+      min-height: clamp(600px, calc(100svh - 74px), 800px);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      padding: 36px 24px 60px;
+      scroll-margin-top: 74px;
+    }
+
+    .radar-stage {
+      position: absolute;
+      width: min(690px, 92vw);
+      height: min(690px, 92vw);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .radar-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px solid rgba(29, 29, 31, 0.055);
+    }
+
+    .radar-ring.r2 { inset: 15%; border-color: rgba(29, 29, 31, 0.06); }
+    .radar-ring.r3 { inset: 32%; border-color: rgba(29, 29, 31, 0.055); }
+
+    .radar-sweep {
+      position: absolute;
+      inset: 4%;
+      border-radius: 50%;
+      background: conic-gradient(
+        from 0deg,
+        rgba(15, 157, 110, 0) 0deg,
+        rgba(15, 157, 110, 0) 304deg,
+        rgba(15, 157, 110, 0.13) 356deg,
+        rgba(15, 157, 110, 0.44) 360deg
+      );
+      animation: radarSpin 11s linear infinite;
+      will-change: transform;
+    }
+
+    .radar-sweep.paused {
+      animation-play-state: paused;
+    }
+
+    .radar-sweep::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 5px rgba(15, 157, 110, 0.16);
+    }
+
+    @keyframes radarSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .radar-note {
+      position: absolute;
+      font-family: var(--font-hand);
+      font-size: 21px;
+      line-height: 1.15;
+      color: rgba(81, 81, 84, 0.72);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .rn-1 { top: 14%; left: -3%; transform: rotate(-6deg); }
+    .rn-2 { top: 18%; right: -5%; transform: rotate(5deg); color: rgba(108, 92, 231, 0.8); }
+    .rn-3 { bottom: 16%; left: -1%; transform: rotate(4deg); color: rgba(15, 157, 110, 0.8); }
+    .rn-4 { bottom: 14%; right: -3%; transform: rotate(-5deg); color: rgba(242, 100, 64, 0.8); }
+
+    /* Unobtrusive autoplay pause control (Vercel & Taste Skill compliance) */
+    .radar-pause {
+      position: absolute;
+      right: 28px;
+      bottom: 24px;
+      z-index: 4;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(245, 245, 247, 0.9);
+      border: 1px solid var(--line);
+      color: var(--ink-sec);
+      display: grid;
+      place-items: center;
+      opacity: 0.72;
+      transition: opacity var(--t-in) var(--ease-ui), background-color var(--t-in) var(--ease-ui), transform var(--t-press) var(--ease-ui);
+    }
+
+    .radar-pause:hover,
+    .radar-pause:focus-visible {
+      opacity: 1;
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+
+    .radar-pause:active { transform: scale(0.95); }
+
+    .hero-center {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 720px;
+    }
+
+    /* Subtle load-once hero choreography (already visible from frame 0 per craft-floor) */
+    @keyframes heroSettle {
+      from { opacity: 0.88; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-enter-1 { animation: heroSettle 620ms var(--ease-enter) both; }
+    .hero-enter-2 { animation: heroSettle 620ms 90ms var(--ease-enter) both; }
+    .hero-enter-3 { animation: heroSettle 560ms 180ms var(--ease-enter) both; }
+
+    .hero-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .hero-name {
+      font-size: clamp(3.15rem, 7.6vw, 5.75rem);
+      font-weight: 800;
+      letter-spacing: -0.038em;
+      line-height: 1.02;
+      margin-bottom: 20px;
+    }
+
+    .hero-name .first { color: var(--coral); }
+    .hero-name .last { color: var(--ink); }
+
+    .hero-sub {
+      font-size: clamp(1.06rem, 1.8vw, 1.32rem);
+      font-weight: 500;
+      color: var(--ink-sec);
+      max-width: 44ch;
+      margin: 0 auto 30px;
+      line-height: 1.5;
+    }
+
+    .hero-links {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+
+    /* Tactile Underline CTA + SVG Arrow Nudge */
+    .underline-cta {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      padding: 6px 0 8px;
+      transition: color var(--t-in) var(--ease-ui), transform var(--t-press) var(--ease-ui);
+    }
+
+    .underline-cta::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--cta-color, var(--coral));
+      transition: transform var(--t-in) var(--ease-ui);
+    }
+
+    .underline-cta svg {
+      transition: transform var(--t-in) var(--ease-ui);
+      flex-shrink: 0;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .underline-cta:hover svg.arrow-diag { transform: translate(2.5px, -2.5px); }
+      .underline-cta:hover svg.arrow-down { transform: translate(2px, 2.5px); }
+    }
+
+    .underline-cta:active { transform: scale(0.985); }
+
+    .underline-cta.blue { --cta-color: var(--blue); }
+    .underline-cta.coral { --cta-color: var(--coral); }
+    .underline-cta.emerald { --cta-color: var(--emerald); }
+    .underline-cta.violet { --cta-color: var(--violet); }
+
+    .ghost-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink-sec);
+      padding: 6px 0 8px;
+      border-bottom: 1.5px solid #DCDCE2;
+      transition: color var(--t-in) var(--ease-ui), border-color var(--t-in) var(--ease-ui);
+    }
+
+    .ghost-link:hover {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+
+    /* ================= SECTION HEADERS ================= */
+    .work-section {
+      padding: 80px 0 36px;
+      scroll-margin-top: 74px;
+    }
+
+    .section-center-head {
+      text-align: center;
+      margin-bottom: 84px;
+    }
+
+    .eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 10px;
+    }
+
+    .eyebrow.violet { color: var(--violet); }
+    .eyebrow.muted { color: var(--ink-muted); }
+
+    .section-h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .short-rule {
+      width: 52px;
+      height: 3px;
+      border-radius: 3px;
+      background: var(--violet);
+      margin: 18px auto 0;
+    }
+
+    /* ================= 50/50 REAL 3D SHOWCASE ROWS ================= */
+    .showcase-row {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.25fr);
+      gap: 56px;
+      align-items: center;
+      margin-bottom: 120px;
+    }
+
+    .showcase-row.reverse {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.92fr);
+    }
+
+    .showcase-row.reverse .showcase-copy { order: 2; }
+    .showcase-row.reverse .showcase-stage { order: 1; }
+
+    .showcase-copy {
+      max-width: 400px;
+      min-width: 0;
+    }
+
+    .showcase-title {
+      font-size: clamp(2.2rem, 4.2vw, 3.35rem);
+      font-weight: 800;
+      letter-spacing: -0.036em;
+      line-height: 1.06;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    .dot-blue { color: var(--blue); }
+    .dot-coral { color: var(--coral); }
+    .dot-emerald { color: var(--emerald); }
+
+    .showcase-desc {
+      font-size: 17px;
+      line-height: 1.56;
+      color: var(--ink-sec);
+      margin-bottom: 24px;
+    }
+
+    .showcase-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 28px 16px;
+      min-width: 0;
+    }
+
+    .render-3d {
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      mix-blend-mode: multiply;
+      transition: transform 520ms var(--ease-enter);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .showcase-row:hover .render-3d {
+        transform: translateY(-5px) scale(1.018);
+      }
+    }
+
+    .float-kpi {
+      position: absolute;
+      z-index: 4;
+      background: #FFFFFF;
+      border: 1px solid rgba(29, 29, 31, 0.06);
+      border-radius: 16px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow-float);
+      min-width: 126px;
+    }
+
+    .float-kpi strong {
+      display: block;
+      font-size: 17.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .float-kpi span {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-sec);
+      margin-top: 2px;
+    }
+
+    .kpi-tl { top: 24px; left: 6px; }
+    .kpi-bl { bottom: 26px; left: 6px; }
+    .kpi-tr { top: 24px; right: 6px; }
+    .kpi-br { bottom: 24px; right: 8px; }
+
+    .hand-note {
+      position: absolute;
+      z-index: 4;
+      font-family: var(--font-hand);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.1;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .hand-note svg { display: block; margin: 3px auto 0; }
+    .hn-blue { color: var(--blue); top: -14px; right: -4px; transform: rotate(-4deg); }
+    .hn-coral { color: var(--coral); top: -14px; left: 6px; transform: rotate(-5deg); }
+    .hn-emerald { color: var(--emerald); top: -10px; right: 2px; transform: rotate(4deg); }
+
+    /* ================= SOFT LILAC SECONDARY BAND (FRAMELESS EDITORIAL SPLIT) ================= */
+    .lilac-band {
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-lilac) 11%, var(--bg-lilac) 89%, #FFFFFF 100%);
+      padding: 96px 0 104px;
+      scroll-margin-top: 74px;
+    }
+
+    .lilac-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 52px;
+      flex-wrap: wrap;
+    }
+
+    .lilac-sub {
+      font-size: 16.5px;
+      color: var(--ink-sec);
+      max-width: 48ch;
+      margin-top: 10px;
+    }
+
+    .two-col-extra {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 56px;
+      border-top: 1px solid rgba(108, 92, 231, 0.16);
+      padding-top: 38px;
+    }
+
+    .extra-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      min-width: 0;
+    }
+
+    .extra-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--violet);
+      margin-bottom: 10px;
+    }
+
+    .extra-col h3 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.028em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .extra-col p {
+      font-size: 15.5px;
+      line-height: 1.58;
+      color: var(--ink-sec);
+      margin-bottom: 18px;
+      max-width: 48ch;
+    }
+
+    .mini-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mini-pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid rgba(29, 29, 31, 0.07);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* ================= CURVED EXPERIENCE TIMELINE ================= */
+    .journey-section {
+      padding: 84px 0 88px;
+      scroll-margin-top: 74px;
+    }
+
+    .journey-intro {
+      max-width: 500px;
+      margin-bottom: 36px;
+    }
+
+    .journey-intro p {
+      font-size: 16.5px;
+      color: var(--ink-sec);
+      margin-top: 10px;
+    }
+
+    .curve-desktop {
+      position: relative;
+      height: 386px;
+      margin-top: 8px;
+    }
+
+    .curve-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 320px;
+      overflow: visible;
+    }
+
+    .curve-hand {
+      position: absolute;
+      top: 8px;
+      left: 42%;
+      font-family: var(--font-hand);
+      font-size: 23px;
+      font-weight: 600;
+      color: var(--violet);
+      line-height: 1.15;
+      text-align: center;
+      transform: rotate(-4deg);
+    }
+
+    .milestone {
+      position: absolute;
+      width: 215px;
+      text-align: left;
+      transition: transform var(--t-in) var(--ease-ui);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .milestone:hover { transform: translateY(-2px); }
+    }
+
+    .m-1 { left: 4%; top: 224px; }
+    .m-2 { left: 29%; top: 194px; }
+    .m-3 { left: 55%; top: 148px; }
+    .m-4 { left: 80%; top: 88px; }
+
+    .m-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      box-shadow: 0 6px 18px rgba(29, 29, 31, 0.06);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 12.5px;
+      margin-bottom: 10px;
+    }
+
+    .milestone h3 { font-size: 16px; font-weight: 800; color: var(--ink); margin-bottom: 3px; }
+    .milestone p { font-size: 13px; color: var(--ink-sec); line-height: 1.42; }
+    .milestone .m-time { display: block; font-size: 12px; color: var(--ink-muted); margin-top: 3px; font-weight: 600; }
+
+    .curve-mobile {
+      display: none;
+      flex-direction: column;
+      gap: 22px;
+      border-left: 2px dashed rgba(108, 92, 231, 0.45);
+      padding-left: 22px;
+      margin-top: 24px;
+    }
+
+    .cm-item { position: relative; }
+    .cm-item::before {
+      content: "";
+      position: absolute;
+      left: -29px;
+      top: 4px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--violet);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.3);
+    }
+
+    .cm-item h3 { font-size: 16px; font-weight: 800; }
+    .cm-item p { font-size: 13.5px; color: var(--ink-sec); margin-top: 2px; }
+
+    /* ================= STACK STRIP ================= */
+    .stack-clean {
+      padding: 36px 0 80px;
+      border-top: 1px solid var(--line);
+    }
+
+    .stack-tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .s-pill {
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid rgba(29, 29, 31, 0.06);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .s-pill.accent {
+      background: rgba(108, 92, 231, 0.08);
+      border-color: rgba(108, 92, 231, 0.2);
+      color: #4C3EC7;
+    }
+
+    /* ================= CONTACT + CLEAN PHOTO ================= */
+    .contact-section {
+      padding: 64px 0 76px;
+      scroll-margin-top: 74px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 56px;
+      align-items: center;
+    }
+
+    .contact-title {
+      font-size: clamp(2.35rem, 4.8vw, 3.8rem);
+      font-weight: 800;
+      letter-spacing: -0.038em;
+      line-height: 1.05;
+      color: var(--ink);
+      margin-bottom: 26px;
+      max-width: 13ch;
+    }
+
+    .pill-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 30px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: var(--shadow-btn);
+      transition: transform var(--t-in) var(--ease-ui), background-color var(--t-in) var(--ease-ui);
+      margin-bottom: 24px;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .pill-cta:hover {
+        background: var(--violet);
+        transform: translateY(-2px);
+      }
+    }
+
+    .pill-cta:active { transform: translateY(1px) scale(0.985); }
+
+    .contact-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .c-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--bg-lilac);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: background-color var(--t-in) var(--ease-ui), color var(--t-in) var(--ease-ui), transform var(--t-press) var(--ease-ui);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .c-chip:hover { background: #EBE9FF; }
+    }
+
+    .c-chip:active { transform: scale(0.985); }
+    .c-chip.copied { background: rgba(15, 157, 110, 0.12); color: #0B7A55; }
+
+    .contact-photo-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      padding-top: 84px;
+    }
+
+    .photo-note-outside {
+      position: absolute;
+      top: 0;
+      right: 12px;
+      font-family: var(--font-hand);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--violet);
+      line-height: 1.12;
+      text-align: center;
+      transform: rotate(-3deg);
+      pointer-events: none;
+    }
+
+    .clean-photo-card {
+      width: 100%;
+      max-width: 340px;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--shadow-photo);
+    }
+
+    .clean-photo-card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center 14%;
+      transition: transform 600ms var(--ease-enter);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .clean-photo-card:hover img { transform: scale(1.025); }
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 max(36px, env(safe-area-inset-bottom));
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer strong { color: var(--ink); font-weight: 700; }
+    .footer a { display: inline-flex; align-items: center; gap: 5px; transition: color var(--t-in) var(--ease-ui); }
+    .footer a:hover { color: var(--ink); }
+
+    /* ================= SLIDE-OVER DRAWER ================= */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(29, 29, 31, 0.36);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open { display: flex; }
+
+    .drawer {
+      width: 100%;
+      max-width: 560px;
+      height: 100%;
+      background: #FFFFFF;
+      padding: 32px 32px 44px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      box-shadow: -20px 0 60px rgba(29, 29, 31, 0.14);
+      animation: drawerIn 220ms var(--ease-enter);
+    }
+
+    @keyframes drawerIn {
+      from { transform: translateX(28px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    .drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .drawer-close {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--bg-soft);
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      transition: background-color var(--t-in) var(--ease-ui), transform var(--t-press) var(--ease-ui);
+    }
+
+    .drawer-close:hover { background: #E8E8ED; }
+    .drawer-close:active { transform: scale(0.95); }
+
+    .drawer h3 { font-size: 27px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 14px; }
+    .drawer-lead { font-size: 15.5px; color: var(--ink-sec); margin-bottom: 24px; line-height: 1.6; }
+
+    .drawer-sec { padding-top: 18px; margin-top: 18px; border-top: 1px solid var(--line); }
+    .drawer-sec h4 { font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 12px; }
+
+    .drawer-list { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .drawer-list li { position: relative; padding-left: 16px; font-size: 14.5px; line-height: 1.56; color: var(--ink); }
+    .drawer-list li::before { content: "•"; position: absolute; left: 0; color: var(--violet); font-weight: 800; }
+    .drawer-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 980px) {
+      .showcase-row,
+      .showcase-row.reverse {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        margin-bottom: 84px;
+      }
+      .showcase-row.reverse .showcase-copy { order: 1; }
+      .showcase-row.reverse .showcase-stage { order: 2; }
+      .showcase-copy { max-width: 100%; }
+      .two-col-extra { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+      .curve-desktop { display: none; }
+      .curve-mobile { display: flex; }
+      .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+      .radar-note { display: none; }
+    }
+
+    @media (max-width: 720px) {
+      .container { padding: 0 20px; }
+      .topnav { display: none; }
+      .menu-btn { display: inline-flex; }
+      .topbar-inner { height: 64px; }
+      .hero { min-height: 520px; padding: 24px 18px 44px; }
+      .radar-pause { right: 16px; bottom: 16px; }
+      .section-center-head { margin-bottom: 48px; }
+      .showcase-stage { padding: 14px 4px; }
+      .float-kpi { padding: 9px 12px; min-width: 102px; }
+      .float-kpi strong { font-size: 15px; }
+      .float-kpi span { font-size: 10.5px; }
+      .hand-note { display: none; }
+      .lilac-band { padding: 64px 0 72px; }
+      .journey-section { padding: 56px 0 64px; }
+      .contact-section { padding: 44px 0; }
+      .photo-note-outside { display: none; }
+      .contact-photo-wrap { padding-top: 0; }
+      .drawer { padding: 24px 20px 36px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .radar-sweep { animation: none; }
+      .hero-enter-1, .hero-enter-2, .hero-enter-3 { animation: none; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Перейти к содержанию</a>
+
+  <!-- MINIMAL HEADER -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#home" class="wordmark">Дмитрий Титов</a>
+
+      <nav class="topnav" aria-label="Основная навигация">
+        <a href="#home" aria-current="page">Главная</a>
+        <a href="#work">Проекты</a>
+        <a href="#more">Дополнительно</a>
+        <a href="#journey">Путь</a>
+        <a href="./Dmitry_Titov_Resume.pdf" download="Dmitry_Titov_Resume.pdf">
+          <span>PDF</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+        </a>
+      </nav>
+
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Мобильная навигация">
+      <a href="#work">Проекты</a>
+      <a href="#more">Агенты и медиа</a>
+      <a href="#journey">Путь и стек</a>
+      <a href="#contact">Связаться (<span translate="no">@D_EDSITE</span>)</a>
+      <a href="./Dmitry_Titov_Resume.pdf" download="Dmitry_Titov_Resume.pdf">Скачать 1-стр. PDF</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO WITH RADAR -->
+    <section class="hero" id="home">
+      <div class="radar-stage" aria-hidden="true">
+        <div class="radar-ring"></div>
+        <div class="radar-ring r2"></div>
+        <div class="radar-ring r3"></div>
+        <div class="radar-sweep" id="radarSweep"></div>
+        <span class="radar-note rn-1"><span translate="no">Bitrix24</span> + AI-бот под NDA</span>
+        <span class="radar-note rn-2">60&nbsp;000+ строк кода</span>
+        <span class="radar-note rn-3">Reverse &amp; субагенты</span>
+        <span class="radar-note rn-4">+ 4&nbsp;года в&nbsp;видеопродакшне</span>
+      </div>
+
+      <button type="button" class="radar-pause" id="radarPauseBtn" aria-label="Приостановить анимацию радара" aria-pressed="false" title="Пауза / Старт анимации">
+        <svg id="radarPauseIcon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      </button>
+
+      <div class="hero-center">
+        <div class="hero-eyebrow hero-enter-1" translate="no">AI INTEGRATION · PRODUCT LEAD · FULL-CYCLE DEV</div>
+        <h1 class="hero-name hero-enter-1">
+          <span class="first">Дмитрий</span> <span class="last">Титов</span>
+        </h1>
+        <p class="hero-sub hero-enter-2">
+          Внедряю ИИ в&nbsp;коммерческие продукты и&nbsp;CRM, проектирую сложную архитектуру и&nbsp;довожу идеи до&nbsp;продакшна.
+        </p>
+        <div class="hero-links hero-enter-3">
+          <a href="#work" class="underline-cta coral">
+            <span>Смотреть проекты</span>
+            <svg class="arrow-down" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="7" x2="17" y2="17"/><polyline points="17 8 17 17 8 17"/></svg>
+          </a>
+          <a href="./Dmitry_Titov_Resume.pdf" download="Dmitry_Titov_Resume.pdf" class="ghost-link">
+            <span>Скачать PDF</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+          </a>
+          <a href="https://t.me/D_EDSITE" target="_blank" rel="noopener noreferrer" class="ghost-link">
+            <span>Telegram <span translate="no">@D_EDSITE</span></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK (3 FRAMELESS 3D PRODUCT SHOWCASES ON PURE WHITE) -->
+    <section class="work-section" id="work">
+      <div class="container">
+        <div class="section-center-head">
+          <div class="eyebrow">ИЗБРАННЫЕ ПРОЕКТЫ</div>
+          <h2 class="section-h2">ИИ, продукт и&nbsp;архитектура</h2>
+          <div class="short-rule" aria-hidden="true"></div>
+        </div>
+
+        <!-- SHOWCASE 1: BITRIX24 + TELEGRAM BOT (NDA) -->
+        <div class="showcase-row">
+          <div class="showcase-copy">
+            <h3 class="showcase-title" translate="no">Bitrix24 AI<span class="dot-blue">.</span></h3>
+            <p class="showcase-desc">
+              Подключил нейросеть к&nbsp;корпоративной CRM и&nbsp;вывел быстрый доступ к&nbsp;данным в&nbsp;Telegram-бота.
+            </p>
+            <button type="button" class="underline-cta blue" data-case="bitrix">
+              <span>Подробнее о&nbsp;кейсе</span>
+              <svg class="arrow-diag" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="hand-note hn-blue" aria-hidden="true">
+              данные CRM прямо<br/>в&nbsp;кармане за&nbsp;секунды
+              <svg width="46" height="34" viewBox="0 0 46 34" fill="none"><path d="M36 4 C28 18, 18 24, 6 24 M13 18 L5 24 L13 30" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="float-kpi kpi-bl">
+              <strong translate="no">NDA</strong>
+              <span>Коммерческий контур</span>
+            </div>
+
+            <div class="float-kpi kpi-br">
+              <strong class="tabular">~2&nbsp;сек</strong>
+              <span>Ответ с&nbsp;телефона</span>
+            </div>
+
+            <img src="./assets/showcase_bitrix.jpg" width="1024" height="768" fetchpriority="high" alt="Интеграция ИИ в Bitrix24 CRM и Telegram-бот" class="render-3d" />
+          </div>
+        </div>
+
+        <!-- SHOWCASE 2: REAL-TIME VOICE-TO-LLM & 60K+ LOC -->
+        <div class="showcase-row reverse">
+          <div class="showcase-copy">
+            <h3 class="showcase-title" translate="no">Voice-to-LLM<span class="dot-coral">.</span></h3>
+            <p class="showcase-desc">
+              Клиент-серверная платформа с&nbsp;живым распознаванием речи <span translate="no">Vosk</span> и&nbsp;оценкой через <span translate="no">Gemini&nbsp;API</span>.
+            </p>
+            <button type="button" class="underline-cta coral" data-case="realtime">
+              <span>Подробнее о&nbsp;кейсе</span>
+              <svg class="arrow-diag" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="hand-note hn-coral" aria-hidden="true">
+              живая речь → Vosk<br/>→ Gemini API в&nbsp;реалтайме
+              <svg width="44" height="32" viewBox="0 0 44 32" fill="none"><path d="M10 4 C14 16, 22 22, 36 22 M29 16 L37 22 L29 28" stroke="#F26440" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="float-kpi kpi-tr">
+              <strong class="tabular">60K+&nbsp;LOC</strong>
+              <span translate="no">Java 21 · TS · Python</span>
+            </div>
+
+            <div class="float-kpi kpi-bl">
+              <strong translate="no">SOCKS5 + ASR</strong>
+              <span class="tabular">20+&nbsp;сетевых пакетов</span>
+            </div>
+
+            <img src="./assets/showcase_voice.jpg" width="1024" height="768" loading="lazy" alt="Голосовой движок Vosk ASR и Gemini API" class="render-3d" />
+          </div>
+        </div>
+
+        <!-- SHOWCASE 3: REVERSE ENGINEERING & AGENTS -->
+        <div class="showcase-row" style="margin-bottom: 56px;">
+          <div class="showcase-copy">
+            <h3 class="showcase-title" translate="no">Reverse &amp; Agents<span class="dot-emerald">.</span></h3>
+            <p class="showcase-desc">
+              Реверс-инжиниринг сторонних плагинов через байткод-хуки, миграция версий и&nbsp;субагенты.
+            </p>
+            <button type="button" class="underline-cta emerald" data-case="reverse">
+              <span>Подробнее о&nbsp;кейсе</span>
+              <svg class="arrow-diag" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="hand-note hn-emerald" aria-hidden="true">
+              нет исходников?<br/>разберу байткод
+              <svg width="42" height="30" viewBox="0 0 42 30" fill="none"><path d="M34 4 C26 15, 18 20, 6 20 M13 14 L5 20 L13 26" stroke="#0F9D6E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="float-kpi kpi-tl">
+              <strong translate="no">Mixins</strong>
+              <span>Инъекции в&nbsp;JAR</span>
+            </div>
+
+            <div class="float-kpi kpi-br">
+              <strong translate="no">Skills + Bots</strong>
+              <span>Мультиагентный стек</span>
+            </div>
+
+            <img src="./assets/showcase_reverse.jpg" width="1024" height="768" loading="lazy" alt="Модульная архитектура, Reverse Engineering и субагенты" class="render-3d" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFT LILAC SECONDARY BAND (FRAMELESS EDITORIAL SPLIT) -->
+    <section class="lilac-band" id="more">
+      <div class="container">
+        <div class="lilac-head">
+          <div>
+            <div class="eyebrow violet">ДОПОЛНИТЕЛЬНЫЕ НАПРАВЛЕНИЯ</div>
+            <h2 class="section-h2">Автоматизация и&nbsp;медиа.</h2>
+            <p class="lilac-sub">
+              Помимо ядра разработки и&nbsp;ИИ-интеграций, самостоятельно закрываю агентные конвейеры и&nbsp;видеопродакшн.
+            </p>
+          </div>
+        </div>
+
+        <div class="two-col-extra">
+          <div class="extra-col">
+            <div>
+              <div class="extra-kicker" translate="no">AGENTS · WEB · AUTOMATION</div>
+              <h3>Субагенты, <span translate="no">Skills</span> и&nbsp;Веб</h3>
+              <p>
+                Проектирую переиспользуемые <span translate="no">Agent Skills</span>, ботов, адаптивные веб-интерфейсы и&nbsp;<span translate="no">Python</span>-пайплайны генерации материалов и&nbsp;PDF.
+              </p>
+              <div class="mini-pills">
+                <span class="mini-pill" translate="no">Custom Skills</span>
+                <span class="mini-pill" translate="no">Telegram Bots</span>
+                <span class="mini-pill" translate="no">Python 3</span>
+                <span class="mini-pill">Адаптивный веб</span>
+              </div>
+            </div>
+            <div>
+              <button type="button" class="underline-cta violet" data-case="agents">
+                <span>Смотреть детали</span>
+                <svg class="arrow-diag" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="extra-col">
+            <div>
+              <div class="extra-kicker">ДОП. КОМПЕТЕНЦИЯ · 4+&nbsp;ГОДА</div>
+              <h3>Видеопродакшн и&nbsp;<span translate="no">Code-as-Video</span></h3>
+              <p>
+                Опыт <span translate="no">Middle</span> режиссёра монтажа в&nbsp;<span translate="no">Adobe Premiere Pro</span> (клипы, гейминг, обзоры, лайфстайл, подкасты, <span translate="no">Reels</span>) плюс рендер видео кодом на&nbsp;<span translate="no">Remotion</span> и&nbsp;AI-озвучка.
+              </p>
+              <div class="mini-pills">
+                <span class="mini-pill" translate="no">Adobe Premiere Pro</span>
+                <span class="mini-pill" translate="no">Remotion (React/TS)</span>
+                <span class="mini-pill">AI-озвучка</span>
+                <span class="mini-pill">Все форматы</span>
+              </div>
+            </div>
+            <div>
+              <button type="button" class="underline-cta violet" data-case="media">
+                <span>Смотреть детали</span>
+                <svg class="arrow-diag" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURVED EXPERIENCE TIMELINE -->
+    <section class="journey-section" id="journey">
+      <div class="container">
+        <div class="journey-intro">
+          <div class="eyebrow muted">ОПЫТ И ВЕКТОР</div>
+          <h2 class="section-h2">Немного контекста.</h2>
+          <p>Как медиапродакшн привёл к&nbsp;разработке, <span translate="no">Reverse Engineering</span> и&nbsp;внедрению ИИ в&nbsp;коммерцию.</p>
+        </div>
+
+        <div class="curve-desktop">
+          <div class="curve-hand" aria-hidden="true">
+            где-то здесь креатив встретился<br/>с&nbsp;кодом и&nbsp;нейросетями.
+          </div>
+
+          <svg class="curve-svg" viewBox="0 0 1056 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M 10 218 C 250 186, 540 162, 1020 32" stroke="#8B7CF6" stroke-width="2" stroke-dasharray="6 7" stroke-linecap="round"/>
+            <path d="M 1006 26 L 1022 32 L 1011 45" stroke="#8B7CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 520 78 C 495 102, 495 124, 514 138 M 506 138 L 516 140 L 515 129" stroke="#6C5CE7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="88" cy="206" r="6" fill="#64748B"/>
+            <circle cx="348" cy="176" r="6" fill="#F26440"/>
+            <circle cx="622" cy="130" r="6" fill="#2563EB"/>
+            <circle cx="886" cy="68" r="14" fill="rgba(15, 157, 110, 0.2)"/>
+            <circle cx="886" cy="68" r="6.5" fill="#0F9D6E"/>
+          </svg>
+
+          <div class="milestone m-1">
+            <div class="m-icon tabular" style="color:#515154;">01</div>
+            <h3>Медиапродакшн</h3>
+            <p><span translate="no">Middle</span> режиссёр монтажа · <span translate="no">Premiere Pro</span>, все форматы и&nbsp;озвучка</p>
+            <span class="m-time tabular">4+&nbsp;года базы</span>
+          </div>
+
+          <div class="milestone m-2">
+            <div class="m-icon tabular" style="color:var(--coral);">02</div>
+            <h3 translate="no">Full-Cycle &amp; Reverse</h3>
+            <p translate="no">Java 21, Mixins, 60K+ LOC, React/TS, Remotion, Python, Web</p>
+            <span class="m-time">Инженерные системы</span>
+          </div>
+
+          <div class="milestone m-3">
+            <div class="m-icon tabular" style="color:var(--blue);">03</div>
+            <h3>ИИ в&nbsp;коммерции</h3>
+            <p><span translate="no">Bitrix24</span> + Telegram-бот (NDA), <span translate="no">Vosk ASR</span>, <span translate="no">Gemini</span>, субагенты</p>
+            <span class="m-time">AI &amp; CRM-внедрения</span>
+          </div>
+
+          <div class="milestone m-4">
+            <div class="m-icon tabular" style="color:var(--emerald);">04</div>
+            <h3 translate="no">AI &amp; Product Lead</h3>
+            <p>Руководитель ИИ-интеграций / главный менеджер по&nbsp;продукту</p>
+            <span class="m-time" style="color:var(--emerald);">Открыт к&nbsp;офферам</span>
+          </div>
+        </div>
+
+        <div class="curve-mobile">
+          <div class="cm-item">
+            <h3>Медиапродакшн (4+&nbsp;года · Middle)</h3>
+            <p><span translate="no">Adobe Premiere Pro</span>: клипы, гейминг, обзоры, лайфстайл, talking head, подкасты, Reels + AI-озвучка.</p>
+          </div>
+          <div class="cm-item">
+            <h3>Full-Cycle разработка и&nbsp;Reverse Engineering</h3>
+            <p>60&nbsp;000+ строк кода: <span translate="no">Java 21</span>, <span translate="no">Mixins/JAR</span>, <span translate="no">TypeScript/React</span>, <span translate="no">Remotion</span>, <span translate="no">Python</span>, адаптивный веб.</p>
+          </div>
+          <div class="cm-item">
+            <h3>Коммерческие ИИ-интеграции</h3>
+            <p><span translate="no">Bitrix24</span> + Telegram-бот (NDA), <span translate="no">Gemini API</span>, <span translate="no">Vosk Offline ASR</span>, боты, субагенты и&nbsp;Agent Skills.</p>
+          </div>
+          <div class="cm-item">
+            <h3>AI Integration &amp; Product Lead (Сейчас)</h3>
+            <p>Открыт к&nbsp;ролям руководителя ИИ-интеграций, главного PM и&nbsp;Full-Cycle разработчика.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLEAN COMPACT STACK STRIP -->
+    <section class="stack-clean" aria-label="Ключевой стек">
+      <div class="container">
+        <div class="eyebrow muted">КЛЮЧЕВОЙ СТЕК</div>
+        <div class="stack-tags-wrap">
+          <span class="s-pill accent" translate="no">Bitrix24 + LLM (NDA)</span>
+          <span class="s-pill accent" translate="no">Telegram Bots</span>
+          <span class="s-pill accent" translate="no">Multi-Agent &amp; Subagents</span>
+          <span class="s-pill accent" translate="no">Gemini API</span>
+          <span class="s-pill accent" translate="no">Vosk Offline ASR</span>
+          <span class="s-pill" translate="no">Java 21 · Fabric · Mixins</span>
+          <span class="s-pill" translate="no">Reverse Engineering</span>
+          <span class="s-pill" translate="no">TypeScript · React</span>
+          <span class="s-pill" translate="no">Remotion</span>
+          <span class="s-pill" translate="no">Python 3</span>
+          <span class="s-pill" translate="no">HTML / CSS / Web-to-PDF</span>
+          <span class="s-pill" translate="no">Git · GitHub · Gradle</span>
+          <span class="s-pill" translate="no">HTTP/SOCKS5 Proxy</span>
+          <span class="s-pill" translate="no">Adobe Premiere Pro</span>
+          <span class="s-pill">AI-озвучка</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + CLEAN REAL PHOTO -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="eyebrow muted">СВЯЗАТЬСЯ</div>
+          <h2 class="contact-title">Хорошие продукты начинаются с&nbsp;диалога.</h2>
+
+          <a href="https://t.me/D_EDSITE" target="_blank" rel="noopener noreferrer" class="pill-cta">
+            <span>Написать в&nbsp;Telegram</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+
+          <div class="contact-chips">
+            <button type="button" class="c-chip" id="copyTgBtn">
+              <svg id="copyIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyLabel"><span translate="no">@D_EDSITE</span> · скопировать</span>
+            </button>
+            <a href="./Dmitry_Titov_Resume.pdf" download="Dmitry_Titov_Resume.pdf" class="c-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+              <span>Скачать PDF</span>
+            </a>
+            <span class="c-chip" translate="no">AI Lead · Product Manager · Dev</span>
+          </div>
+        </div>
+
+        <div class="contact-photo-wrap">
+          <div class="photo-note-outside" aria-hidden="true">
+            Долистали до&nbsp;сюда?<br/>Тогда нам точно стоит пообщаться.
+            <svg width="42" height="30" viewBox="0 0 42 30" fill="none" style="display:block;margin:2px auto 0;"><path d="M30 4 C26 16, 18 22, 8 24 M15 18 L7 24 L15 29" stroke="#6C5CE7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="clean-photo-card">
+            <img src="./assets/portrait.jpg" width="930" height="1240" loading="lazy" alt="Дмитрий Титов" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <strong>Дмитрий Титов</strong>
+      <span translate="no">2026 · AI · Product · Engineering</span>
+      <a href="#home">
+        <span>Наверх</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER DRAWER FOR DEEP TECHNICAL DETAILS -->
+  <div class="drawer-backdrop" id="drawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer" id="drawerPanel">
+      <div class="drawer-top">
+        <span class="eyebrow violet" id="drawerEyebrow" style="margin:0;"></span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Закрыть панель">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <h3 id="drawerTitle"></h3>
+      <p class="drawer-lead" id="drawerLead"></p>
+      <div id="drawerContent"></div>
+    </div>
+  </div>
+
+  <div class="sr-only" id="liveAnnouncer" aria-live="polite"></div>
+
+  <script>
+    // Mobile Menu
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener("click", () => {
+        const open = mobileMenu.classList.toggle("open");
+        menuBtn.setAttribute("aria-expanded", String(open));
+      });
+      mobileMenu.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          mobileMenu.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
+    // Radar Pause / Play Toggle
+    const radarSweep = document.getElementById("radarSweep");
+    const radarPauseBtn = document.getElementById("radarPauseBtn");
+    const radarPauseIcon = document.getElementById("radarPauseIcon");
+    if (radarSweep && radarPauseBtn) {
+      radarPauseBtn.addEventListener("click", () => {
+        const paused = radarSweep.classList.toggle("paused");
+        radarPauseBtn.setAttribute("aria-pressed", String(paused));
+        radarPauseBtn.setAttribute("aria-label", paused ? "Возобновить анимацию радара" : "Приостановить анимацию радара");
+        radarPauseIcon.innerHTML = paused
+          ? '<polygon points="7,5 19,12 7,19"/>'
+          : '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>';
+      });
+    }
+
+    // Active Nav Tracking on Scroll
+    const navLinks = document.querySelectorAll('.topnav a[href^="#"]');
+    const trackedSections = ["home", "work", "more", "journey"].map((id) => document.getElementById(id)).filter(Boolean);
+    if ("IntersectionObserver" in window && trackedSections.length) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const activeId = entry.target.id;
+            navLinks.forEach((link) => {
+              if (link.getAttribute("href") === `#${activeId}`) {
+                link.setAttribute("aria-current", "page");
+              } else {
+                link.removeAttribute("aria-current");
+              }
+            });
+          }
+        });
+      }, { rootMargin: "-35% 0px -55% 0px" });
+      trackedSections.forEach((sec) => obs.observe(sec));
+    }
+
+    // Deep-dive CTO details + URL sync (?case=...)
+    const DETAILS = {
+      bitrix: {
+        eyebrow: "NDA · КОММЕРЧЕСКИЙ ПРОЕКТ",
+        title: "Интеграция ИИ в Bitrix24 CRM и Telegram-бот",
+        lead: "Подключил нейросетевой контур к корпоративной CRM Bitrix24 и сделал Telegram-бота для быстрого мобильного доступа к нужным данным по запросу.",
+        points: [
+          "Интеграция поверх Bitrix24 REST API и webhooks с маршрутизацией пользовательских запросов к нужным сущностям CRM.",
+          "Мобильный Telegram-бот возвращает структурированную выжимку за пару секунд — без входа в десктопную CRM.",
+          "Проект выполнен в закрытом коммерческом контуре с соблюдением NDA и разграничения прав доступа."
+        ],
+        stack: ["Bitrix24 CRM", "LLM Integration", "Telegram Bot API", "REST / Webhooks", "NDA"]
+      },
+      realtime: {
+        eyebrow: "60 000+ LOC · REAL-TIME AI",
+        title: "Голосовой Voice-to-LLM движок и клиент-серверная платформа",
+        lead: "Спроектировал многомодульную систему на Java 21 с потоковым распознаванием речи, оценкой через Gemini API в реальном времени и сетевой синхронизацией.",
+        points: [
+          "Локальный Offline ASR (Vosk Speech-to-Text): захват микрофона, калибровка шума (noise floor) и синхронизация по точному таймеру.",
+          "Отказоустойчивый клиент Gemini API: автообнаружение рабочих моделей, retry-циклы при 503/таймаутах и thinking-safe парсер.",
+          "Нативный слой HTTP/SOCKS5-прокси с авторизацией и чтением системного прокси ОС.",
+          "20+ кастомных клиент-серверных пакетов, 3D-анимации GeckoLib, проектная документация DESIGN.md / STAGES.md и GitHub QA."
+        ],
+        stack: ["Java 21", "Gemini API", "Vosk Offline ASR", "SOCKS5/HTTP Proxy", "Client-Server", "GeckoLib 3D"]
+      },
+      reverse: {
+        eyebrow: "REVERSE ENGINEERING & AGENTS",
+        title: "Реверс-инжиниринг плагинов, Mixins и мультиагентная автоматизация",
+        lead: "Работа со сторонним скомпилированным кодом без исходников, миграция версий движков и автоматизация процессов через субагентов.",
+        points: [
+          "Декомпиляция и анализ сторонних JAR-плагинов, внедрение логики на уровне байткода через Fabric Mixins без форков.",
+          "Интеграция Simple Voice Chat API с пространственной фильтрацией аудиопакетов.",
+          "Кросс-версионная миграция систем (1.21.1 → 1.21.11), автосборка релизов в Gradle и Python RCON-управление сервером.",
+          "Проектирование переиспользуемых Agent Skills (SKILL.md), адаптивная вёрстка и конвейер Python + Headless Chrome для генерации PDF."
+        ],
+        stack: ["Reverse Engineering", "Mixins / Bytecode", "VoiceChat API", "Gradle CI", "Python RCON", "Agent Skills"]
+      },
+      agents: {
+        eyebrow: "AGENTS · WEB · AUTOMATION",
+        title: "Мультиагентные пайплайны, боты и адаптивная вёрстка",
+        lead: "Системная работа с ИИ-агентами, субагентами и автоматизированными пайплайнами сборки веб-интерфейсов и документов.",
+        points: [
+          "Создание переиспользуемых Agent Skills (SKILL.md) и handoff-протоколов для предсказуемого качества сборки.",
+          "Адаптивная вёрстка под ПК и мобильные устройства (HTML5 / CSS3 / SVG), генерация A4 PDF через Headless Chrome.",
+          "Python-скрипты автоматизации и обработки графики (программное удаление фона с BFS flood-fill и RGBA PNG)."
+        ],
+        stack: ["Multi-Agent Systems", "Custom Agent Skills", "Python 3", "HTML5 / CSS3 / SVG", "Headless Chrome"]
+      },
+      media: {
+        eyebrow: "ДОП. НАПРАВЛЕНИЕ · 4+ ГОДА",
+        title: "Видеопродакшн, Code-as-Video (Remotion) и AI-озвучка",
+        lead: "Дополнительный сильный блок: 4+ года на позиции Middle режиссёра монтажа в Adobe Premiere Pro плюс программный рендер видео кодом.",
+        points: [
+          "Форматы монтажа в Adobe Premiere Pro: клипы, гейминг, обзоры, лайфстайл, talking head, подкасты и вертикальные (Reels/Shorts).",
+          "Процедурная генерация видеосцен кодом в Remotion (React 18 + TypeScript) с анимацией по аудио-огибающим (audio envelopes).",
+          "AI-озвучка, синтез и адаптация голоса, саунд-дизайн и генеративный визуал."
+        ],
+        stack: ["Adobe Premiere Pro (4+ года)", "Remotion (React/TS)", "AI-озвучка", "Саунд-дизайн", "Все форматы"]
+      }
+    };
+
+    const backdrop = document.getElementById("drawerBackdrop");
+    const dEyebrow = document.getElementById("drawerEyebrow");
+    const dTitle = document.getElementById("drawerTitle");
+    const dLead = document.getElementById("drawerLead");
+    const dContent = document.getElementById("drawerContent");
+    const dClose = document.getElementById("drawerClose");
+    let lastTrigger = null;
+
+    function syncUrlCase(id) {
+      try {
+        const url = new URL(window.location.href);
+        if (id) url.searchParams.set("case", id);
+        else url.searchParams.delete("case");
+        history.replaceState(null, "", url.toString());
+      } catch {}
+    }
+
+    function openDrawer(id, triggerEl) {
+      const item = DETAILS[id];
+      if (!item) return;
+      lastTrigger = triggerEl || document.activeElement;
+      dEyebrow.textContent = item.eyebrow;
+      dTitle.textContent = item.title;
+      dLead.textContent = item.lead;
+      dContent.innerHTML = `
+        <div class="drawer-sec">
+          <h4>Техническая начинка</h4>
+          <ul class="drawer-list">
+            ${item.points.map((p) => `<li>${p}</li>`).join("")}
+          </ul>
+        </div>
+        <div class="drawer-sec">
+          <h4>Стек</h4>
+          <div class="drawer-tags">
+            ${item.stack.map((s) => `<span class="s-pill" translate="no">${s}</span>`).join("")}
+          </div>
+        </div>
+      `;
+      backdrop.classList.add("open");
+      backdrop.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      syncUrlCase(id);
+      dClose.focus();
+    }
+
+    function closeDrawer() {
+      backdrop.classList.remove("open");
+      backdrop.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      syncUrlCase(null);
+      if (lastTrigger && typeof lastTrigger.focus === "function") lastTrigger.focus();
+    }
+
+    document.querySelectorAll("[data-case]").forEach((btn) => {
+      btn.addEventListener("click", () => openDrawer(btn.dataset.case, btn));
+    });
+
+    dClose.addEventListener("click", closeDrawer);
+    backdrop.addEventListener("click", (e) => { if (e.target === backdrop) closeDrawer(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && backdrop.classList.contains("open")) closeDrawer(); });
+
+    // Open deep-linked ?case=... if present
+    try {
+      const initialCase = new URLSearchParams(window.location.search).get("case");
+      if (initialCase && DETAILS[initialCase]) openDrawer(initialCase, null);
+    } catch {}
+
+    // In-place tactile copy feedback (Taste Skill motion rule)
+    const copyBtn = document.getElementById("copyTgBtn");
+    const copyIcon = document.getElementById("copyIcon");
+    const copyLabel = document.getElementById("copyLabel");
+    const liveAnnouncer = document.getElementById("liveAnnouncer");
+    let copyTimer = null;
+
+    if (copyBtn) {
+      copyBtn.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText("@D_EDSITE"); } catch {}
+        copyBtn.classList.add("copied");
+        copyIcon.innerHTML = '<polyline points="20 6 9 17 4 12"/>';
+        copyLabel.textContent = "Скопировано: @D_EDSITE";
+        liveAnnouncer.textContent = "Telegram @D_EDSITE скопирован в буфер обмена";
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+          copyBtn.classList.remove("copied");
+          copyIcon.innerHTML = '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>';
+          copyLabel.innerHTML = '<span translate="no">@D_EDSITE</span> · скопировать';
+        }, 1900);
+      });
+    }
+  </script>
+</body>
+</html>
